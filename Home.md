@@ -1,1 +1,2 @@
-Welcome to the hpc-tips wiki!
+Welcome to the HPC-tips wiki!
+
